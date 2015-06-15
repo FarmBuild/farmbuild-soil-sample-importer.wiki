@@ -27,6 +27,7 @@ _**Expected Result:**_
 Successful generation of farm data JSON 
 
 _**Step 2:**_
+
 Access Soil Sample HTML page
 
 _**Expected Result:**_
@@ -43,3 +44,46 @@ _**Expected Result:**_
 2. Import Soil sample button available
 
 _**Step 4:**_
+
+Select Import Soil sample and upload farm 12. csv file
+
+_**Expected Result:**_
+
+CSV data available
+
+_**Step 5:**_
+
+Auto link "A4N_PdID" with the "Farm Paddock Name"
+
+_**Expected Result:**_
+
+"Farm Paddock Name" automatically linked to the A4N_PdID Names
+
+_**Step 6:**_
+
+Link the drop-down list with the columns provided
+
+_**Expected Result:**_
+
+Export button available
+
+_**Step 7:**_
+
+Export new farm data with soil sample info
+
+_**Expected Result:**_
+
+New JSON file created
+
+_**Step 8:**_
+
+Return to the FarmBuild Soil Sample Importer home page
+Upload the new farm data with Soil info
+
+_**Expected Result:**_
+
+Soil info and farm data displayed
+Classifications provided and colour coded
+Paddock groups listed and average classifications provided
+Raw JSON output displayed
+
