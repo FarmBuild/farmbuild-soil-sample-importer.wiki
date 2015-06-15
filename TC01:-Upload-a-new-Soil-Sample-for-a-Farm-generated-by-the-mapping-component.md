@@ -13,13 +13,33 @@ Upload the JSON export into the soil sample importer and map soil sample results
 
 _**Pre-Condition:**_
 
+Farm 12 .csv available
+
 _**Steps to Complete:**_
 
 _**Step 1:**_
 
-
+Create Farm 12 farm data using Mapping Component.
+Paddocks assigned groups
 
 _**Expected Result:**_
 
+Successful generation of farm data JSON 
 
+_**Step 2:**_
+Access Soil Sample HTML page
 
+_**Expected Result:**_
+
+Successfully accessed HTML page via browsers
+
+_**Step 3:**_
+
+Upload generated farm data JSON
+
+_**Expected Result:**_
+
+1. Paddocks list with no Soil Sample data
+2. Import Soil sample button available
+
+_**Step 4:**_
