@@ -13,8 +13,8 @@ The soil sample importer enables you to load a FarmData json and import soil sam
 ### Customizable reference JSON structures
 There are two JSON files required to carry out with the sample result importing. These files are fully customizable.
 * Import Field Defaults
-  *kjh
-  *khjj
+*   kjh
+*   khjj
  
 * Soil Classification Defaults
 
