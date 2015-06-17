@@ -31,6 +31,7 @@ This file describes the range classifications for the import fields defined in t
         * min  : Min value of the range
         * max : Max value of the range.
         * defaultColor  : The color code for each range.  
+
 Complex range classifications, ranges based on other range values, has not yet been implemented in the current farmbuil-soil-sample-importer component.
 The default file been used in these examples can be found at [/src/soil-classification/defaults.conf.src.js](https://github.com/FarmBuild/farmbuild-soil-sample-importer/blob/master/src/soil-classification/defaults.conf.src.js).
 
