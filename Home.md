@@ -1,6 +1,6 @@
 # FarmBuild Soil Sample Importer Wiki
 
-The soil sample importer enables you to load a FarmData json and import soil sample results in to it.
+The soil sample importer enables you to load a FarmData JOSN and import soil sample results in to it.
 
 ### Inputs
 * FarmData JSON. Refer to [farmbuild-farmdata](https://github.com/FarmBuild/farmbuild-farmdata/wiki) component wiki for more details of the contents of the JSON.
@@ -11,7 +11,7 @@ The soil sample importer enables you to load a FarmData json and import soil sam
 
 
 ### Customizable reference JSON structures
-There are two JSON files required to carry out with the sample result importing. These files are fully customizable.  
+There are two JSON files required to carry out the sample result importing. These files are fully customizable.  
 * Import Field Defaults  
 This file defines the fields which the user has to match the CSV columns to. 
 The mandatory keys currently in the file are described below  
@@ -30,7 +30,8 @@ This file describes the range classifications for the import fields defined in t
         * name:  Name visible to the user when the classification is done.
         * min  : Min value of the range
         * max : Max value of the range.
-        * defaultColor  : The color code for each range
+        * defaultColor  : The color code for each range.  
+Complex range classifications, ranges based on other range values, has not yet been implemented in the current farmbuil-soil-sample-importer component.
 The default file been used in these examples can be found at [/src/soil-classification/defaults.conf.src.js](https://github.com/FarmBuild/farmbuild-soil-sample-importer/blob/master/src/soil-classification/defaults.conf.src.js).
 
 
