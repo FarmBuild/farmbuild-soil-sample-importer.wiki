@@ -25,7 +25,7 @@ The default file been used in these examples can be found at [/src/import-field-
  
 * Soil Classification Defaults
 This file describes the range classifications for the import fields defined in the above mentioned import field defaults file. All the import fields need not have a range classification. A range classification of a single field currently has the following keys.
-   *name
+    *name
     *ranges
         *name:
         *min
