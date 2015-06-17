@@ -2,7 +2,7 @@
 
 The soil sample importer enables you to load a FarmData JOSN and import soil sample results in to it.
 
-This module has the capability to average out values ovaer paddocks, if there is more than one sample result associated with a paddock. FarmData block could contain paddock groups. This paddock groups allows user to group paddocks. For more details of manipulating paddock groups please refer [farmbuild-wep-mapping](https://github.com/FarmBuild/farmbuild-web-mapping/wiki). The soils sample importer is capable of averaging out values across these paddock groups as well.
+This module has the capability to average out values over paddocks, if there is more than one sample result associated with a paddock. FarmData block could contain paddock groups. This paddock groups allows user to group paddocks. For more details of manipulating paddock groups please refer [farmbuild-wep-mapping](https://github.com/FarmBuild/farmbuild-web-mapping/wiki). The soils sample importer is capable of averaging out values across these paddock groups as well.
 
 Range based classification is also part of the API functions. Using two JSON files its possible to define which fields are mandatory to import and the classification information of those fields. These two files are explained in detail below. These two files are fully customizable, but the keys seen in these JSON files are esseintail.
 
