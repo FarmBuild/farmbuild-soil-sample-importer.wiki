@@ -25,12 +25,12 @@ The default file been used in these examples can be found at [/src/import-field-
  
 * Soil Classification Defaults
 This file describes the range classifications for the import fields defined in the above mentioned import field defaults file. All the import fields need not have a range classification. A range classification of a single field currently has the following keys.
-    *name  
-    *ranges  
-        * *name:  
-* *         *min  
-* *         *max
-* *         *defaultColor
+     *name  
+*     ranges  
+name:  
+min  
+max
+defaultColor
 The default file been used in these examples can be found at [/src/soil-classification/defaults.conf.src.js](https://github.com/FarmBuild/farmbuild-soil-sample-importer/blob/master/src/soil-classification/defaults.conf.src.js).
 
 
