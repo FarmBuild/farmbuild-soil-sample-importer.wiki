@@ -28,9 +28,9 @@ This file describes the range classifications for the import fields defined in t
     * name  
     * ranges  
         * name:  
-* min  
-* max
-* defaultColor
+        * min  
+        * max
+        * defaultColor
 The default file been used in these examples can be found at [/src/soil-classification/defaults.conf.src.js](https://github.com/FarmBuild/farmbuild-soil-sample-importer/blob/master/src/soil-classification/defaults.conf.src.js).
 
 
