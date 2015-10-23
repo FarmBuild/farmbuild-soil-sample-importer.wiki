@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [FarmBuild Soil Sample Importer Wiki](#farmbuild-soil-sample-importer-wiki)
+  - [Inputs](#inputs)
+  - [Output](#output)
+  - [Customizable reference JSON structures](#customizable-reference-json-structures)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # FarmBuild Soil Sample Importer Wiki
 
 The soil sample importer enables you to load and import soil sample results into the FarmData JSON .
